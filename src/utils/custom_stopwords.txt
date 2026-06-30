@@ -1,0 +1,38 @@
+# ==========================================
+# KEYWORD BLOCKLIST (RAG Réglementaire)
+# Add one word per line. Lines starting with # are ignored.
+# ==========================================
+
+# Technical / web noise
+www
+http
+https
+gt
+lt
+amp
+pdf
+page
+section
+chapter
+case
+spaces
+
+# IT formatting noise
+leading
+trailing
+underscore
+slashes
+slash
+format
+file
+xml
+
+# Overly generic corporate words
+data
+updated
+attention
+final
+status
+reference
+note
+important
